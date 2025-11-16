@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}회원가입{% endblock %}
+{% block content %}
+<h3 class="mb-3">회원가입</h3>
+<form method="post" action="{{ url_for('signup') }}">
+  <div class="mb-3">
+    <input type="text" name="username" class="form-control" placeholder="아이디" required />
+  </div>
+  <div class="mb-3">
+    <input type="password" name="password" class="form-control" placeholder="비밀번호" required />
+  </div>
+  <button type="submit" class="btn btn-success w-100">회원가입</button>
+</form>
+<p class="text-center mt-3">
+  이미 계정이 있으신가요? <a href="{{ url_for('login') }}">로그인</a>
+</p>
+{% endblock %}
